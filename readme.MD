@@ -1,0 +1,1 @@
+This is a mini project that I made to test my knowledge in Django Channels and Websockets
